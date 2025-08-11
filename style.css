@@ -1,0 +1,10 @@
+body{
+            background :linear-gradient(rgb(238, 130, 238));
+        }
+      img{
+        height : 200px;
+        width:250px;
+        border:spx solid black;
+        border-radius:10px;
+        box-shadow:5px 5px 5px 5px;
+        }  
